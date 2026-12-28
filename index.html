@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <meta name="description" content="Грузоперевозки и переезды по Новосибирску и области. Газели от 900 рублей в час, грузчики и подача автомобиля круглосуточно.">
+  <title>ГрузЛиния — грузоперевозки в Новосибирске</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="ГрузЛиния — на главную">
+        <span class="brand-mark" aria-hidden="true">ГЛ</span>
+        <span class="brand-copy"><strong>ГрузЛиния</strong><small>Перевозки и переезды</small></span>
+      </a>
+      <div class="header-meta">
+        <span class="meta-item"><span class="meta-label">Город</span><strong>Новосибирск и область</strong></span>
+        <span class="meta-item"><span class="meta-label">Режим работы</span><strong>Круглосуточно</strong></span>
+      </div>
+      <div class="header-actions">
+        <a class="phone-link" href="tel:+73830000000">+7 (383) 000-00-00</a>
+        <a class="button button-small button-dark" href="#calculator">Рассчитать рейс</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span>ГРУЗОПЕРЕВОЗКИ ПО ГОРОДУ И ОБЛАСТИ</p>
+          <h1>Подача Газели от <span>25 минут</span> с фиксированной почасовой оплатой</h1>
+          <p class="hero-lead">Свой автопарк от 1,5 до 5 тонн. Грузчики с ремнями и инструментом для разборки мебели.</p>
+          <div class="hero-actions">
+            <a class="button button-accent" href="#calculator">Рассчитать стоимость <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#contacts">Написать в Telegram <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-facts">
+            <div><strong>24/7</strong><span>Принимаем заявки</span></div>
+            <div><strong>от 2 часов</strong><span>Минимальный заказ</span></div>
+            <div><strong>1,5–5 т</strong><span>Грузоподъёмность</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Иллюстрация грузового автомобиля">
+          <div class="visual-top"><span>АВТОПАРК ГРУЗЛИНИЯ</span><span>01 / 03</span></div>
+          <svg class="truck-illustration" viewBox="0 0 620 330" role="img" aria-labelledby="truck-title">
+            <title id="truck-title">Грузовой фургон на дороге</title>
+            <path d="M25 276H590" stroke="#cbd5e1" stroke-width="2"/>
+            <path d="M60 293H560" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="14 12"/>
+            <rect x="70" y="77" width="330" height="173" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="5"/>
+            <path d="M400 135H480L545 196V250H400Z" fill="#d97706" stroke="#0f172a" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M430 148H474L519 194H430Z" fill="#f8fafc" stroke="#0f172a" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M70 111H400" stroke="#e2e8f0" stroke-width="2"/>
+            <path d="M92 150H360" stroke="#e2e8f0" stroke-width="2"/>
+            <text x="112" y="205" fill="#0f172a" font-size="29" font-weight="800" letter-spacing="2">ГРУЗЛИНИЯ</text>
+            <text x="114" y="229" fill="#64748b" font-size="12" font-weight="600" letter-spacing="2">НОВОСИБИРСК</text>
+            <rect x="540" y="214" width="10" height="22" rx="2" fill="#f8fafc"/>
+            <circle cx="166" cy="254" r="31" fill="#0f172a"/>
+            <circle cx="166" cy="254" r="13" fill="#cbd5e1"/>
+            <circle cx="465" cy="254" r="31" fill="#0f172a"/>
+            <circle cx="465" cy="254" r="13" fill="#cbd5e1"/>
+            <path d="M58 250H576" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+          <div class="visual-caption"><strong>Перевозки без лишних условий</strong><span>Стоимость известна до выезда</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator-section section" id="calculator">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span>РАСЧЁТ ЗА 1 МИНУТУ</p><h2>Стоимость перевозки</h2></div>
+          <p>Выберите машину и параметры заказа. Сумма обновится автоматически.</p>
+        </div>
+        <div class="calculator-layout">
+          <div class="calculator-panel panel">
+            <div class="field-group">
+              <label class="field-label" for="vehicle">1. Выберите автомобиль</label>
+              <div class="vehicle-options">
+                <label class="vehicle-option">
+                  <input type="radio" name="vehicle" value="900" data-name="Газель 3м" checked>
+                  <span class="vehicle-option-content"><strong>Газель 3м</strong><span>900 ₽ / час</span></span>
+                  <span class="radio-mark" aria-hidden="true"></span>
+                </label>
+                <label class="vehicle-option">
+                  <input type="radio" name="vehicle" value="1100" data-name="Газель удлиненная 4.2м">
+                  <span class="vehicle-option-content"><strong>Газель удлиненная 4.2м</strong><span>1 100 ₽ / час</span></span>
+                  <span class="radio-mark" aria-hidden="true"></span>
+                </label>
+                <label class="vehicle-option">
+                  <input type="radio" name="vehicle" value="1600" data-name="Грузовик 5 тонн">
+                  <span class="vehicle-option-content"><strong>Грузовик 5 тонн</strong><span>1 600 ₽ / час</span></span>
+                  <span class="radio-mark" aria-hidden="true"></span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="field-heading"><label class="field-label" for="hours">2. Время аренды</label><output class="range-value" id="hours-output" for="hours">2 часа</output></div>
+              <input class="range-input" type="range" id="hours" min="2" max="10" step="1" value="2">
+              <div class="range-limits"><span>2 часа — минимум</span><span>10 часов</span></div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="loaders">3. Количество грузчиков</label>
+              <div class="select-wrap"><select id="loaders" name="loaders"><option value="0">Без грузчиков</option><option value="1">1 человек</option><option value="2">2 человека</option><option value="4">4 человека</option></select></div>
+              <p class="field-note">Доплата — 500 ₽ / час за каждого грузчика.</p>
+            </div>
+
+            <div class="field-group distance-group">
+              <label class="check-row" for="outside-city"><input type="checkbox" id="outside-city"><span class="custom-check" aria-hidden="true"></span><span><strong>Выезд за пределы города</strong><small>Доплата 35 ₽ за каждый километр</small></span></label>
+              <div class="distance-input" id="distance-wrap" hidden><label for="distance">Расстояние за городом, км</label><input id="distance" type="number" min="1" max="1000" step="1" value="10" inputmode="numeric" disabled><span>км</span></div>
+            </div>
+          </div>
+
+          <aside class="summary-panel panel">
+            <p class="summary-kicker">ПРЕДВАРИТЕЛЬНЫЙ РАСЧЁТ</p>
+            <div class="total-price"><span id="total-price">1 800</span><small>₽</small></div>
+            <p class="summary-description">Итоговая стоимость по выбранным параметрам</p>
+            <div class="summary-lines">
+              <div><span id="summary-vehicle">Газель 3м</span><strong id="summary-car-cost">1 800 ₽</strong></div>
+              <div><span id="summary-hours-label">Аренда, 2 часа</span><strong id="summary-loaders-cost">0 ₽</strong></div>
+              <div id="summary-distance-row" hidden><span>Выезд за город</span><strong id="summary-distance-cost">0 ₽</strong></div>
+            </div>
+            <div class="summary-note"><span class="note-icon">i</span><span>Минимальный заказ — 2 часа. Дополнительные услуги и простой согласуются до начала работ.</span></div>
+            <form class="order-form" id="order-form">
+              <h3>Оставить заявку</h3>
+              <label class="sr-only" for="customer-name">Имя</label>
+              <input id="customer-name" name="name" type="text" placeholder="Имя" autocomplete="name" required minlength="2">
+              <label class="sr-only" for="customer-phone">Телефон</label>
+              <input id="customer-phone" name="phone" type="tel" placeholder="Телефон" autocomplete="tel" required>
+              <button class="button button-accent button-submit" type="submit">Заказать машину <span aria-hidden="true">→</span></button>
+              <p class="form-legal">Нажимая кнопку, вы соглашаетесь на обработку контактных данных для связи по заявке.</p>
+              <p class="form-notice" id="form-notice" role="status" aria-live="polite" hidden></p>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="fleet-section section" id="fleet">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span>АВТОПАРК</p><h2>Машины и тарифы</h2></div>
+          <p>Подберём кузов под объём груза и маршрут.</p>
+        </div>
+        <div class="fleet-grid">
+          <article class="fleet-card panel">
+            <div class="fleet-card-top"><span class="fleet-number">01</span><span class="fleet-type">ДО 1,5 ТОНН</span></div>
+            <div class="fleet-art small-truck" aria-hidden="true"><div class="art-cargo"></div><div class="art-cab"></div><i></i><b></b></div>
+            <h3>Газель 3м</h3>
+            <p class="fleet-description">Для квартирных переездов, бытовой техники и небольших партий товара.</p>
+            <dl class="spec-list"><div><dt>Длина</dt><dd>3,0 м</dd></div><div><dt>Ширина</dt><dd>2,0 м</dd></div><div><dt>Высота</dt><dd>1,8 м</dd></div><div><dt>Объём</dt><dd>10,8 м³</dd></div></dl>
+            <div class="fleet-price"><span>От 2 часов</span><strong>1 800 ₽</strong></div>
+          </article>
+          <article class="fleet-card panel">
+            <div class="fleet-card-top"><span class="fleet-number">02</span><span class="fleet-type">ДО 1,5 ТОНН</span></div>
+            <div class="fleet-art long-truck" aria-hidden="true"><div class="art-cargo"></div><div class="art-cab"></div><i></i><b></b></div>
+            <h3>Газель удлиненная 4.2м</h3>
+            <p class="fleet-description">Для мебели, длинномерных предметов и объёмных переездов.</p>
+            <dl class="spec-list"><div><dt>Длина</dt><dd>4,2 м</dd></div><div><dt>Ширина</dt><dd>2,0 м</dd></div><div><dt>Высота</dt><dd>2,0 м</dd></div><div><dt>Объём</dt><dd>16,8 м³</dd></div></dl>
+            <div class="fleet-price"><span>От 2 часов</span><strong>2 200 ₽</strong></div>
+          </article>
+          <article class="fleet-card panel">
+            <div class="fleet-card-top"><span class="fleet-number">03</span><span class="fleet-type">ДО 5 ТОНН</span></div>
+            <div class="fleet-art heavy-truck" aria-hidden="true"><div class="art-cargo"></div><div class="art-cab"></div><i></i><b></b></div>
+            <h3>Грузовик 5 тонн</h3>
+            <p class="fleet-description">Для крупных переездов, оборудования и коммерческих грузов.</p>
+            <dl class="spec-list"><div><dt>Длина</dt><dd>6,0 м</dd></div><div><dt>Ширина</dt><dd>2,4 м</dd></div><div><dt>Высота</dt><dd>2,2 м</dd></div><div><dt>Объём</dt><dd>31,7 м³</dd></div></dl>
+            <div class="fleet-price"><span>От 2 часов</span><strong>3 200 ₽</strong></div>
+          </article>
+        </div>
+        <p class="fleet-disclaimer">Габариты указаны для расчёта вместимости кузова. Фактические размеры автомобиля уточняйте при заказе.</p>
+      </div>
+    </section>
+
+    <section class="contact-strip" id="contacts">
+      <div class="container contact-strip-inner">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span>НУЖНА МАШИНА?</p><h2>Рассчитаем маршрут и время подачи</h2></div>
+        <div class="contact-strip-actions"><a class="button button-accent" href="tel:+73830000000">Позвонить диспетчеру</a><a class="telegram-link" href="#footer">Контакты и адрес <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand brand-light" href="#"><span class="brand-mark">ГЛ</span><span class="brand-copy"><strong>ГрузЛиния</strong><small>Перевозки и переезды</small></span></a><p>Грузоперевозки по Новосибирску и области.</p></div>
+      <div class="footer-column"><h3>Адрес базы</h3><p>г. Новосибирск,<br>адрес уточняется</p></div>
+      <div class="footer-column"><h3>Связь</h3><a href="tel:+73830000000">+7 (383) 000-00-00</a><p>Круглосуточно</p></div>
+      <div class="footer-column"><h3>Реквизиты</h3><p>ИП [Фамилия Имя Отчество]<br>ИНН [номер]<br>ОГРНИП [номер]</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="current-year">2026</span> ГрузЛиния</span><span>Информация и тарифы на сайте носят справочный характер.</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
